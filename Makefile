@@ -1,5 +1,5 @@
 
-obj-m := tophalf.o
+obj-m := irq_reg.o
 
 KERNELDIR ?= /lib/modules/$(shell uname -r)/build
 
