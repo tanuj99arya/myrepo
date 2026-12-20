@@ -1,5 +1,5 @@
 
-obj-m := irq_reg.o
+obj-m := irq_flags.o
 
 KERNELDIR ?= /lib/modules/$(shell uname -r)/build
 
